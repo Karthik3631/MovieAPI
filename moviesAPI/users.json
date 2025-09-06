@@ -1,0 +1,6 @@
+[
+    { "name":"Karthik","email":"karthik@example.com","password":"1234"},
+    { "name":"Kala","email":"kala@example.com","password":"4231"},
+    { "name":"Bala","email":"bala@example.com","password":"5678"},
+    { "name":"Sathya","email":"sathya@example.com","password":"1234"}
+]
